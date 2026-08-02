@@ -1,1 +1,1 @@
-variable "rglaxman1"{}
+variable "rg-laxman1"{}

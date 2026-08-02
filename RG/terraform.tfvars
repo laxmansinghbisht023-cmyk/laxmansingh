@@ -1,6 +1,6 @@
-rglaxman1 = {
+rg-laxman1 = {
     rglaxman1={
-        name =  "rg-laxman1235"
-        location    =   "South India"
+        name =  "laxmanrg"
+        location    =   "Central India"
     }
 }
